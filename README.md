@@ -9,4 +9,6 @@ This repository is the public website and the download page for **Levy’s Suite
 
 The source files of the apps are not in this repository.
 
+Contact: snclevy@gmail.com
+
 © 2026–2027 Jonathan Levy.
