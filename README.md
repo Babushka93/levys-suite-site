@@ -9,6 +9,8 @@ This repository is the public website and the download page for **Levy’s Suite
 - Licence: see [LICENSE](LICENSE). It lets you use the suite free for teaching and learning and share the unmodified files. You may not sell it or share modified versions.
 - Third-party software and fonts: see [credits](credits.html) and [third-party-licences.txt](third-party-licences.txt).
 
+`version.json` describes the latest published release (version, date, download links, file sizes and SHA-256 hashes, and a one-line what's new). `tools/release.sh` in the main project writes it when a release is published.
+
 The source files of the apps are not in this repository.
 
 Contact: snclevy@gmail.com
