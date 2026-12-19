@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "name": "Levy’s Suite",
-  "version": "4.0.114",
-  "build": 114,
+  "version": "4.0.116",
+  "build": 116,
   "date": "2026-12-19",
-  "whats_new": "One name everywhere, the public contact email and font credits, the correct version number, and a clearer Full test option.",
-  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.114",
+  "whats_new": "Escape rooms (Year 8 Fremantle gaol) and six new themes: Elegance, Holo, Leaf, Honeydew, Frozen Melon and Karaoke Fantasy",
+  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.116",
   "downloads": {
     "teacher": {
       "file": "Levys-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Suite-4.0.html",
-      "bytes": 37831019,
-      "sha256": "dc88c00054cf70fe9490321e362cc2c5c23e1590557d8d6049ff699f2318bc2f"
+      "bytes": 39004170,
+      "sha256": "461fbbbb94c65a5343f96a096c23e949db09301177e10ffbe58e724572e808c7"
     },
     "student": {
       "file": "Levys-Student-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Student-Suite-4.0.html",
-      "bytes": 31679468,
-      "sha256": "abccea6939050165a72b4f1e57afa47d605e84d56c2ec5b42bdafb8e7133d635"
+      "bytes": 32852264,
+      "sha256": "c77f599e2dd09916b7d9f300ec692cf64e3dfc930660b7220243bb1ee5641fed"
     }
   }
 }
