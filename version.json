@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "Levy’s Suite",
+  "version": "4.0.114",
+  "build": 114,
+  "date": "2026-12-19",
+  "whats_new": "One name everywhere, the public contact email and font credits, the correct version number, and a clearer Full test option.",
+  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.114",
+  "downloads": {
+    "teacher": {
+      "file": "Levys-Suite-4.0.html",
+      "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Suite-4.0.html",
+      "bytes": 37831019,
+      "sha256": "dc88c00054cf70fe9490321e362cc2c5c23e1590557d8d6049ff699f2318bc2f"
+    },
+    "student": {
+      "file": "Levys-Student-Suite-4.0.html",
+      "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Student-Suite-4.0.html",
+      "bytes": 31679468,
+      "sha256": "abccea6939050165a72b4f1e57afa47d605e84d56c2ec5b42bdafb8e7133d635"
+    }
+  }
+}
