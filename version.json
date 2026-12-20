@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "name": "Levy’s Suite",
-  "version": "4.0.118",
-  "build": 118,
+  "version": "4.0.119",
+  "build": 119,
   "date": "2026-12-20",
-  "whats_new": "Escape rooms for Years 7, 9 and 10, tidied senior lessons, richer question wording, a Clear everything button and safer files and codes",
-  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.118",
+  "whats_new": "Levy’s Suite on the web, set work by link or code, a Videos window, Save my data, safer pages and a tidier Remove names tool",
+  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.119",
   "downloads": {
     "teacher": {
       "file": "Levys-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Suite-4.0.html",
-      "bytes": 45351262,
-      "sha256": "e7b7e2ac9e41d008c9d996b9cf2761ab79b3d648947c2b5772fa665d297a0c70"
+      "bytes": 45808348,
+      "sha256": "8e7a071f51ce250b1cdc732de2a45e9c17243f701636257d11cce443c77c88c8"
     },
     "student": {
       "file": "Levys-Student-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Student-Suite-4.0.html",
-      "bytes": 38932220,
-      "sha256": "7c9887fc5abac70ec6d76c938018198cc34f4c4fe17c73b7dfd6a4e4f515f4f9"
+      "bytes": 39385421,
+      "sha256": "18b4900d3e79ffada766759177febd5f0a51e7978d2518cddb061ab57a02788a"
     }
   }
 }
