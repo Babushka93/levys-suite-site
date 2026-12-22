@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "name": "Levy’s Suite",
-  "version": "4.0.119",
-  "build": 119,
-  "date": "2026-12-20",
-  "whats_new": "Levy’s Suite on the web, set work by link or code, a Videos window, Save my data, safer pages and a tidier Remove names tool",
-  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.119",
+  "version": "4.0.120",
+  "build": 120,
+  "date": "2026-12-22",
+  "whats_new": "Copy link, Maths topics on the website, Six new escape rooms, Richer question wording, Tidier printouts and PowerPoints, Safer pages, Year 9 videos",
+  "release_page": "https://github.com/Babushka93/levys-suite-site/releases/tag/v4.0.120",
   "downloads": {
     "teacher": {
       "file": "Levys-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Suite-4.0.html",
-      "bytes": 45808348,
-      "sha256": "8e7a071f51ce250b1cdc732de2a45e9c17243f701636257d11cce443c77c88c8"
+      "bytes": 47109842,
+      "sha256": "671b77b4eccfe30d8386b23949293f2d9aef36e55c8f11d5089e16e36e6afa75"
     },
     "student": {
       "file": "Levys-Student-Suite-4.0.html",
       "url": "https://github.com/Babushka93/levys-suite-site/releases/latest/download/Levys-Student-Suite-4.0.html",
-      "bytes": 39385421,
-      "sha256": "18b4900d3e79ffada766759177febd5f0a51e7978d2518cddb061ab57a02788a"
+      "bytes": 40674692,
+      "sha256": "5bcbf40533f885d5117a5381576f54ec7201097d4f5eb7cda705c1fb706d53ad"
     }
   }
 }
