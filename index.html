@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-K+TzPm4c3nrdlJgA5U12l63XqKIJ/dXXLkrLNOnVEHc='; style-src 'sha256-d3tJtXv3LYSc9Vr7gzyIq46sabfDaB7qS4aa1rgg22s='; base-uri 'none'; form-action 'none'; img-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Levy’s Suite has moved</title>
+<style>body{margin:0;font:18px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:#fffdf7;color:#1c2330}main{max-width:34em;margin:8vh auto;padding:0 1.2em}h1{font-size:1.6em;margin:.2em 0 .6em}a.b,button{display:inline-block;margin:.4em .6em .4em 0;padding:.65em 1.1em;border-radius:.5em;border:2px solid #1c2330;background:#E8B100;color:#1c2330;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}button.s{background:#fff}a:focus,button:focus{outline:3px solid #1c2330;outline-offset:2px}#keep{display:none;border:2px solid #1c2330;border-radius:.6em;padding:.2em 1em 1em;margin:1em 0;background:#fff}#say{min-height:1.5em;font-weight:600}</style>
+</head>
+<body>
+<main>
+<h1>Levy’s Suite has moved</h1>
+<p>The website is now at <strong>blackswanmaths.github.io</strong>. You are being taken to the same page there.</p>
+<p><a class="b" id="go" href="https://blackswanmaths.github.io/">Go to the new address</a></p>
+<div id="keep"><h2>If you saved work here, press Save my data first</h2>
+<p>Work saved in this browser stays with the old address. Save it to a file here, then open the new address and load the file back (Settings, Look and access, Load it back). Nothing is sent anywhere.</p>
+<p><button id="save" type="button" class="s">Save my data to a file</button></p>
+<p id="say" role="status"></p></div>
+<noscript><p>Please use the link above. If you saved work here, ask the person who set it up how to bring it across.</p></noscript>
+</main>
+<script>(function () {
+  "use strict";
+  var NEW = "https://blackswanmaths.github.io/", ROOT = "/levys-suite-site/", w = window, loc = w.location;
+  function dest() {
+    var p = String(loc.pathname || ""), rest = "";
+    if (p.indexOf(ROOT) === 0) { rest = p.slice(ROOT.length); }
+    if (!/^[A-Za-z0-9._\-\/]*$/.test(rest) || rest.indexOf("..") >= 0 || rest.indexOf("//") >= 0 || rest.charAt(0) === "/") { rest = ""; }
+    if (rest === "404.html") { rest = ""; }
+    return NEW + rest + String(loc.search || "") + String(loc.hash || "");
+  }
+  var KEY_RE = /^(olna|levy)[-_][A-Za-z0-9_.\-:]{1,80}$/i, SKIP = { "levy-pwa-install-snooze": 1, "levy-assign-cur": 1 };
+  function keys() {
+    var out = [], i, k;
+    try { for (i = 0; i < w.localStorage.length; i++) { k = w.localStorage.key(i); if (KEY_RE.test(k) && !Object.prototype.hasOwnProperty.call(SKIP, k)) { out.push(k); } } } catch (e) { }
+    return out.sort();
+  }
+  function fnv(s) { var h = 2166136261, i; for (i = 0; i < s.length; i++) { h = (h ^ s.charCodeAt(i)) >>> 0; h = Math.imul(h, 16777619) >>> 0; } return h >>> 0; }
+  function sum(s) { return fnv(s).toString(36).slice(0, 5).toUpperCase(); }
+  function build(ks) {
+    var plain = {}, i, v, sorted, o = [];
+    for (i = 0; i < ks.length; i++) { v = w.localStorage.getItem(ks[i]); if (typeof v === "string") { plain[ks[i]] = v; } }
+    sorted = Object.keys(plain).sort(); for (i = 0; i < sorted.length; i++) { o.push([sorted[i], plain[sorted[i]]]); }
+    return { format: "levys-suite-data", v: 1, app: /student/i.test(String(loc.pathname)) ? "student" : "teacher", saved: new Date().toISOString(), count: sorted.length, sum: sum(JSON.stringify(o)), keys: plain };
+  }
+  var go = document.getElementById("go"), keep = document.getElementById("keep"), say = document.getElementById("say"), save = document.getElementById("save"), to = dest();
+  go.setAttribute("href", to);
+  var ks = keys();
+  if (!ks.length) { try { loc.replace(to); } catch (e) { } return; }
+  keep.style.display = "block";
+  save.addEventListener("click", function () {
+    try {
+      var d = new Date(), name = "levys-suite-data-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ".json",
+          blob = new Blob([JSON.stringify(build(ks))], { type: "application/json" }), a = document.createElement("a");
+      a.href = w.URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      say.textContent = "Saved to your Downloads as " + name + ". At the new address open Settings, Look and access, and press Load it back.";
+    } catch (e) { say.textContent = "Sorry, the file could not be saved here."; }
+  });
+}());</script>
+</body>
+</html>
